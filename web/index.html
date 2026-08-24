@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Aditya Pal - Senior Flutter & Mobile Developer | Lead AI & Full-Stack Engineer. 7+ years building high-scale apps with 1M+ downloads. Contact: +91 7834822293">
+  <meta name="keywords" content="Aditya Pal, Senior Flutter Developer, Mobile App Developer, AI Engineer, Full Stack Developer, React Native, Shiprocket, Noida, India, App Development, Software Engineer, Agentic AI, Real-Time Systems">
+  <meta name="author" content="Aditya Pal">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="IN-UP">
+  <meta name="geo.placename" content="Noida, India">
+  <link rel="canonical" href="https://adityapal.dev">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aditya Pal | Senior Software Engineer">
+  <meta property="og:description" content="Building production systems that scale to millions. Flutter, AI Systems, Real-Time Architecture.">
+  <meta property="og:url" content="https://adityapal.dev">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aditya Pal | Senior Software Engineer">
+  <meta name="twitter:description" content="Building production systems that scale to millions. Flutter, AI Systems, Real-Time Architecture.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Aditya Pal">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#0A0A0F">
+  <meta name="msapplication-navbutton-color" content="#0A0A0F">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Aditya Pal | Senior Software Engineer</title>
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <style>
+    body {
+      background-color: #0A0A0F;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    
+    /* Loading indicator while Flutter initializes */
+    .loading-indicator {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #0A0A0F;
+      z-index: 9999;
+    }
+    
+    .loading-indicator::after {
+      content: "";
+      width: 40px;
+      height: 40px;
+      border: 3px solid rgba(99, 102, 241, 0.2);
+      border-top-color: #6366F1;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="loading-indicator" id="loading"></div>
+  <script>
+    window.addEventListener('flutter-first-frame', function() {
+      const loader = document.getElementById('loading');
+      if (loader) {
+        loader.style.opacity = '0';
+        loader.style.transition = 'opacity 0.3s';
+        setTimeout(() => loader.remove(), 300);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
